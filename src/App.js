@@ -1,24 +1,23 @@
-import logo from './logo.svg';
-import './App.css';
+import React from "react";
+import { Provider } from "react-redux";
+import { store } from "./Store";
+import AddTask from "./Components/AddTask";
+import ListTask from "./Components/ListTask";
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    // Provider makes the Redux store available to all child components
+    <Provider store={store}>
+      <div style={{ textAlign: "center", padding: "20px" }}>
+        <h1>📝 ToDo App with Redux</h1>
+
+        {/* Component to add new tasks */}
+        <AddTask />
+
+        {/* Component to display and filter tasks */}
+        <ListTask />
+      </div>
+    </Provider>
   );
 }
 
