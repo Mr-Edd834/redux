@@ -42,4 +42,3 @@ export const store = configureStore({
     tasks: tasksSlice.reducer
   }
 });
-export default store;

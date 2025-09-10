@@ -1,6 +1,6 @@
 import React, { useState } from "react";
 import { useDispatch } from "react-redux";
-import { toggleTask, editTask } from "../Store";
+import { toggleTask, editTask } from "./store";
 
 function Task({ task }) {
   const dispatch = useDispatch();
