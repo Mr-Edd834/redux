@@ -1,7 +1,7 @@
 import React, { useState } from "react";
 import { useDispatch } from "react-redux";
 // ✅ import directly from store.js
-import { addTask } from "./Store";
+import { addTask } from "../Store";
 
 function AddTask() {
   const [description, setDescription] = useState("");

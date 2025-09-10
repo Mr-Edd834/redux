@@ -1,7 +1,7 @@
 import React from "react";
 import { useSelector, useDispatch } from "react-redux";
 import Task from "./Task";
-import { setFilter } from "./store";
+import { setFilter } from "../Store";
 
 function ListTask() {
   // Get tasks and filter from Redux store
